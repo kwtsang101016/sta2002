@@ -67,6 +67,27 @@
         font-size: 17px;
         line-height: 1.5;
       }
+      .survey {
+        display: block;
+        margin: 0 0 28px;
+        padding: 16px 20px;
+        background: var(--red);
+        color: var(--white);
+        border: 3px solid var(--ink);
+        box-shadow: 5px 5px 0 var(--ink);
+        text-decoration: none;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      .survey strong {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 17px;
+      }
+      .survey:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 7px 7px 0 var(--ink);
+      }
       .grid {
         display: grid;
         gap: 16px;
@@ -112,6 +133,10 @@
       <p class="kicker">CUHK(SZ) · STA2002</p>
       <h1>Interactive Lectures</h1>
       <p class="lead">Probability and Statistics II — choose a topic below.</p>
+      <a class="survey" href="https://v.wjx.cn/vm/PkEQTD2.aspx" target="_blank" rel="noreferrer">
+        <strong>Share your feedback: were the interactive slides useful?</strong>
+        Please take our end-of-course survey. Tap here to open it.
+      </a>
       <div class="grid">
         <a class="card" href="./introduction/">
           <strong>Introduction &amp; Preliminary</strong>
@@ -170,7 +195,7 @@
           <span>The likelihood ratio statistic, critical regions, and the z, t and chi-square tests as special cases.</span>
         </a>
       </div>
-      <footer>More topics will be added to this site during the semester.</footer>
+      <footer>That’s all for the course. Good luck for your final!</footer>
     </main>
   </body>
 </html>
